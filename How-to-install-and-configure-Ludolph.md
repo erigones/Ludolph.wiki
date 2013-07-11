@@ -50,7 +50,7 @@ vim /etc/ludolph.cfg
   * `daemon = true` # We are going to run Ludolph in daemon mode
   * `username = ludolph@example.com` # Use a dedicated jabber account for Ludolph
   * `password = ludolphpassword`
-  * You also probably want to fill in your jabber ID into the `users` and `admins` configuration variables, so nobody except you will be able to talk to Ludolph
+  * You probably want to fill in your jabber ID into the `users` and `admins` configuration variables so nobody (except you) will be able to talk to Ludolph
 
 1. Adjust the configuration file ownership and permissions. Nobody except the user under which Ludolph runs should be able to read it<pre>
 chown root:USERgroup /etc/ludolph.cfg
