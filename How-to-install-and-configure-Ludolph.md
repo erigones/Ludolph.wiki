@@ -29,7 +29,7 @@ chmod +x /etc/init.d/ludolph
 1. Edit the init script, mainly the following variables <pre>
 vim /etc/init.d/ludolph
 </pre>
-  * `USER` - run ludolph under this user. Use the zabbix user if you plan to integrate Ludolph with zabbix
+  * `USER` - run ludolph under this user. Use the zabbix user if you plan to integrate Ludolph with Zabbix
   * `PIDFILE` - path to pid file. Make sure that `USER` has proper write permissions
   * `DAEMON` - path to the ludolph executable script
 
