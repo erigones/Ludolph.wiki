@@ -42,10 +42,12 @@ curl -o /etc/ludolph.cfg https://raw.github.com/erigones/Ludolph/master/ludolph/
 wget -O /etc/ludolph.cfg https://raw.github.com/erigones/Ludolph/master/ludolph/ludolph.cfg.example
 </pre>
 
-1. Edit the configuration file `/etc/ludolph.cfg`:
-  * `daemon = true` # we are going to run Ludolph in daemon mode
-  * `username = ludolph@example.com` # use a dedicated jabber account for Ludolph
-  * `password = ludolphpassword`
+1. Edit the configuration file `/etc/ludolph.cfg` <pre>
+[global]
+daemon = true # we are going to run Ludolph in daemon mode
+username = ludolph@example.com # use a dedicated jabber account for Ludolph
+password = ludolphpassword`
+</pre>
   * You probably want to fill in your jabber ID into the `users` and `admins` configuration variables so nobody (except you) will be able to talk to Ludolph
 
 1. Adjust the configuration file ownership and permissions. Nobody except the user under which Ludolph runs should be able to read it<pre>
