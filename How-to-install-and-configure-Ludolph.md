@@ -61,3 +61,6 @@ chmod 0640 /etc/ludolph.cfg
 /etc/init.d/ludolph start
 </pre>
   * In case of problems, check the `logfile`
+
+
+Check out the [Zabbix integration howto](How to configure Zabbix to work with Ludolph) if you wish to setup zabbix alerting and control via Ludolph
