@@ -6,7 +6,7 @@ First, make sure you have got your [Ludolph bot up and running](How to install a
 
 1. Create a new zabbix user dedicated for Ludolph in `Administration -> Users -> Create user`
  * Unfortunately the user has to be a _Zabbix Super Admin_ (i.e. to be able to control maintenance periods)
- * The user can a should have disabled access to the frontend
+ * The user can and should have disabled access to the frontend
 
 1. Create new media type in `Administration -> Media types -> Create media type`
  * Name: Ludolph
