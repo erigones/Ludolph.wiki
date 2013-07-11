@@ -53,8 +53,10 @@ wget -O /etc/ludolph.cfg https://raw.github.com/erigones/Ludolph/master/ludolph/
 1. Edit the configuration file `/etc/ludolph.cfg`
 ```
 [global]
-daemon = true # we are going to run Ludolph in daemon mode
-username = ludolph@example.com # use a dedicated jabber account for Ludolph
+# We are going to run Ludolph in daemon mode
+daemon = true
+# Use a dedicated jabber account for Ludolph
+username = ludolph@example.com
 password = ludolphpassword
 ```
   * You probably want to fill in your jabber ID into the `users` and `admins` configuration variables so nobody (except you) will be able to talk to Ludolph
