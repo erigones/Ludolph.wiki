@@ -56,3 +56,8 @@ vim /etc/ludolph.cfg
 chown root:USERgroup /etc/ludolph.cfg
 chmod 0640 /etc/ludolph.cfg
 </pre>
+
+1. Start Ludolph <pre>
+/etc/init.d/ludolph start
+</pre>
+  * In case of problems, check the `logfile`
