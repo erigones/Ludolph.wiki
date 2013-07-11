@@ -1,5 +1,3 @@
-h1. Ludolph Jabber Bot
-
 * [[How to install and configure Ludolph]]
 
 !http://dano.neocities.org/IMG_1659_small.jpg!
