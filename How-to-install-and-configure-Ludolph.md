@@ -26,9 +26,7 @@ wget -O /etc/init.d/ludolph https://raw.github.com/erigones/Ludolph/master/init.
 chmod +x /etc/init.d/ludolph
 </pre>
 
-1. Edit the init script, mainly the following variables <pre>
-vim /etc/init.d/ludolph
-</pre>
+1. Edit the init script `/etc/init.d/ludolph`, mainly the following variables:
   * `USER` - run ludolph under this user. Use the zabbix user if you plan to integrate Ludolph with Zabbix
   * `PIDFILE` - path to pid file. Make sure that `USER` has proper write permissions
   * `DAEMON` - path to the ludolph executable script
@@ -44,9 +42,7 @@ curl -o /etc/ludolph.cfg https://raw.github.com/erigones/Ludolph/master/ludolph/
 wget -O /etc/ludolph.cfg https://raw.github.com/erigones/Ludolph/master/ludolph/ludolph.cfg.example
 </pre>
 
-1. Edit the configuration file <pre>
-vim /etc/ludolph.cfg
-</pre>
+1. Edit the configuration file `/etc/ludolph.cfg`:
   * `daemon = true` # we are going to run Ludolph in daemon mode
   * `username = ludolph@example.com` # use a dedicated jabber account for Ludolph
   * `password = ludolphpassword`
