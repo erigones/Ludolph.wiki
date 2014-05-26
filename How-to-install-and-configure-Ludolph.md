@@ -1,77 +1,83 @@
 ### Installation
 
-1. Get pip 
-  * RHEL/CentOS/Scientific/Fedora - make sure you have enabled the epel repository
-```
-yum install python-pip
-```
-  * Debian/Ubuntu
-```
-apt-get install python-pip
-```
+1. Get pip
+    * RHEL/CentOS/Scientific/Fedora - make sure you have enabled the epel repository
 
-1. Install Ludolph
-  * RHEL/CentOS/Scientific/Fedora
-```
-python-pip install ludolph
-```
-  * Debian/Ubuntu
-```
-pip install ludolph
-```
+        ```
+        yum install python-pip
+        ```
+    * Debian/Ubuntu
 
-1. Download the init script
-  * RHEL/CentOS/Scientific/Fedora
-```
-curl -o /etc/init.d/ludolph https://raw.github.com/erigones/Ludolph/master/init.d/ludolph.redhat
-chmod +x /etc/init.d/ludolph
-```
-  * Debian/Ubuntu
-```
-wget -O /etc/init.d/ludolph https://raw.github.com/erigones/Ludolph/master/init.d/ludolph.debian
-chmod +x /etc/init.d/ludolph
-```
+        ```
+        apt-get install python-pip
+        ```
+2. Install Ludolph
+    * RHEL/CentOS/Scientific/Fedora
 
-1. Edit the init script `/etc/init.d/ludolph`, mainly the following variables:
-  * `USER` - run ludolph under this user. Use the zabbix user if you plan to integrate Ludolph with Zabbix
-  * `PIDFILE` - path to pid file. Make sure that `USER` has proper write permissions
-  * `DAEMON` - path to the ludolph executable script
+        ```
+        python-pip install ludolph
+        ```
+    * Debian/Ubuntu
+
+        ```
+        pip install ludolph
+        ```
+3. Download the init script
+    * RHEL/CentOS/Scientific/Fedora
+
+        ```
+        curl -o /etc/init.d/ludolph https://raw.github.com/erigones/Ludolph/master/init.d/ludolph.redhat
+        chmod +x /etc/init.d/ludolph
+        ```
+    * Debian/Ubuntu
+
+        ```
+        wget -O /etc/init.d/ludolph https://raw.github.com/erigones/Ludolph/master/init.d/ludolph.debian
+        chmod +x /etc/init.d/ludolph
+        ```
+4. Edit the init script `/etc/init.d/ludolph`, mainly the following variables:
+    * `USER` - run ludolph under this user. Use the zabbix user if you plan to integrate Ludolph with Zabbix
+    * `PIDFILE` - path to pid file. Make sure that `USER` has proper write permissions
+    * `DAEMON` - path to the ludolph executable script
 
 
 ### Configuration
 
 1. Download the configuration file
-  * RHEL/CentOS/Scientific/Fedora
-```
-curl -o /etc/ludolph.cfg https://raw.github.com/erigones/Ludolph/master/ludolph/ludolph.cfg.example
-```
-  * Debian/Ubuntu
-```
-wget -O /etc/ludolph.cfg https://raw.github.com/erigones/Ludolph/master/ludolph/ludolph.cfg.example
-```
+    * RHEL/CentOS/Scientific/Fedora
 
-1. Edit the configuration file `/etc/ludolph.cfg`
-```
-[global]
+        ```
+        curl -o /etc/ludolph.cfg https://raw.github.com/erigones/Ludolph/master/ludolph/ludolph.cfg.example
+        ```
+    * Debian/Ubuntu
+
+        ```
+        wget -O /etc/ludolph.cfg https://raw.github.com/erigones/Ludolph/master/ludolph/ludolph.cfg.example
+        ```
+2. Edit the configuration file `/etc/ludolph.cfg`
+
+    ```
+    [global]
 # We are going to run Ludolph in daemon mode
-daemon = true
+    daemon = true
 # Use a dedicated jabber account for Ludolph
-username = ludolph@example.com
-password = ludolphpassword
-```
-  * You probably want to fill in your jabber ID into the `users` and `admins` configuration variables so nobody (except you) will be able to talk to Ludolph
+    username = ludolph@example.com
+    password = ludolphpassword
+    ```
+    * You probably want to fill in your jabber ID into the `users` and `admins` configuration variables so nobody (except you) will be able to talk to Ludolph
 
-1. Adjust the configuration file ownership and permissions. Nobody except the user under which Ludolph runs should be able to read it
-```
-chown root:USERgroup /etc/ludolph.cfg
-chmod 0640 /etc/ludolph.cfg
-```
+3. Adjust the configuration file ownership and permissions. Nobody except the user under which Ludolph runs should be able to read it
 
-1. Start Ludolph
-```
-/etc/init.d/ludolph start
-```
-  * In case of problems, check the `logfile`
+    ```
+    chown root:USERgroup /etc/ludolph.cfg
+    chmod 0640 /etc/ludolph.cfg
+    ```
+4. Start Ludolph
+
+    ```
+    /etc/init.d/ludolph start
+    ```
+    * In case of problems, check the `logfile`
 
 
 ***
