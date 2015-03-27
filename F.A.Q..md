@@ -1,0 +1,3 @@
+#### Why name Ludolph?
+
+First Ludolph was written for Raspberry Pi, so naming bot after Ludolph transcendental number (π) was the first choice...
