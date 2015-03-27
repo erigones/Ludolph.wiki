@@ -1,5 +1,6 @@
 * [[How to install and configure Ludolph]]
 * [[How to configure Zabbix to work with Ludolph]]
+* [[User subscription management]]
 
-!http://dano.neocities.org/IMG_1659_small.jpg!
+!https://github.com/erigones/Ludolph/raw/master/ludolph/plugins/avatars/ludolph.png!
 
