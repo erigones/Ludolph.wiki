@@ -1,7 +1,6 @@
 * [[How to install and configure Ludolph]]
+* [[F.A.Q.]]
 * [[How to configure Zabbix to work with Ludolph]]
 * [[User subscription management]]
 
 !https://github.com/erigones/Ludolph/raw/master/ludolph/plugins/avatars/ludolph.png!
-
-* [[F.A.Q.]]
