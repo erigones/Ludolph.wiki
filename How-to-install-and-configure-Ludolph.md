@@ -60,7 +60,8 @@
     [global]
 # We are going to run Ludolph in daemon mode
     daemon = true
-# Uncomment, add path to pid file. Make sure that `USER` has proper write permissions
+# Uncomment, add path to pid file
+# Make sure that `USER` has proper write permissions
     pidfile = /tmp/ludolph.pid
 # Use a dedicated jabber account for Ludolph
     username = ludolph@example.com
