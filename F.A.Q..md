@@ -8,10 +8,14 @@ This is functionality available only to admin users. Ludolph has pre-defined lis
 
     avatar-list
 
-Seleted avatar can be set by running command:
+Selected avatar can be set by running command:
 
     avatar-set ludolph.png
 
-You can define specific directory where you have stored your own avatar files. To do so just specify absolute path in config option:
+You can define specific directory where you have stored your own avatar files. To do so just specify absolute path in configuration option:
 
     avatar_dir =
+
+#### Can I create plugin for Ludolph?
+
+Yes, absolutely. Ludolph support 3rd party plugins, you can read more in article [[How-to-create-plugin]]
