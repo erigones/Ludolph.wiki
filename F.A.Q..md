@@ -12,7 +12,7 @@ An avatar can be set by running the command:
 
     avatar-set ludolph.png
 
-You can define a specific directory where you have stored your own avatar files. To do so just specify an absolute path in configuration option:
+You can define a specific directory where you have stored your own avatar files. To do so just specify an absolute path in the configuration option:
 
     avatar_dir =
 
