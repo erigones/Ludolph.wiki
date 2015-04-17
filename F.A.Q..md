@@ -18,4 +18,4 @@ You can define a specific directory where you have stored your own avatar files.
 
 #### Can I create a plugin for Ludolph?
 
-Yes, absolutely. Ludolph supports 3rd party plugins, you can read more about it in the article [[How to create plugin]]
+Yes, absolutely. Ludolph supports 3rd party plugins, you can read more about it in the article [[How to create a plugin]]
