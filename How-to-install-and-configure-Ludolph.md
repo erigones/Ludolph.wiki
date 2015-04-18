@@ -37,7 +37,7 @@
         ```
 4. Edit the init script `/etc/init.d/ludolph`, mainly the following variables:
     * `USER` - run ludolph under this user
-    * `PIDFILE` - path to pid file. Make sure that `USER` has proper write permissions
+    * `PIDDIR` and `PIDFILE` - path to pid file. Make sure that `USER` has proper write permissions
     * `DAEMON` - path to the ludolph executable script
 
 
