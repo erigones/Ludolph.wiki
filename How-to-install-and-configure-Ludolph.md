@@ -72,7 +72,7 @@
 3. Adjust the configuration file ownership and permissions. Nobody except the user under which Ludolph runs should be able to read it
 
     ```
-    chown USER:USERgroup /etc/ludolph.cfg
+    chown USER /etc/ludolph.cfg
     chmod 0600 /etc/ludolph.cfg
     ```
 4. Start Ludolph
