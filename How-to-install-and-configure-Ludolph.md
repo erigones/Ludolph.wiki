@@ -36,7 +36,7 @@
         chmod +x /etc/init.d/ludolph
         ```
 4. Edit the init script `/etc/init.d/ludolph`, mainly the following variables:
-    * `USER` - run ludolph under this user. Use the zabbix user if you plan to integrate Ludolph with Zabbix
+    * `USER` - run ludolph under this user
     * `PIDFILE` - path to pid file. Make sure that `USER` has proper write permissions
     * `DAEMON` - path to the ludolph executable script
 
@@ -72,8 +72,8 @@
 3. Adjust the configuration file ownership and permissions. Nobody except the user under which Ludolph runs should be able to read it
 
     ```
-    chown root:USERgroup /etc/ludolph.cfg
-    chmod 0640 /etc/ludolph.cfg
+    chown USER:USERgroup /etc/ludolph.cfg
+    chmod 0600 /etc/ludolph.cfg
     ```
 4. Start Ludolph
 
