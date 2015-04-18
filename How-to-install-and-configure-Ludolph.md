@@ -1,6 +1,6 @@
 ### Installation
 
-1. Get pip
+1. **Get pip**
     * RHEL/CentOS/Scientific/Fedora - make sure you have enabled the epel repository
 
         ```
@@ -11,7 +11,7 @@
         ```
         apt-get install python-pip
         ```
-2. Install Ludolph
+2. **Install Ludolph**
     * RHEL/CentOS/Scientific/Fedora
 
         ```
@@ -22,7 +22,7 @@
         ```
         pip install ludolph
         ```
-3. Download the init script
+3. **Download the init script**
     * RHEL/CentOS/Scientific/Fedora
 
         ```
@@ -35,15 +35,15 @@
         wget -O /etc/init.d/ludolph https://raw.github.com/erigones/Ludolph/master/init.d/ludolph.debian
         chmod +x /etc/init.d/ludolph
         ```
-4. Edit the init script `/etc/init.d/ludolph`, mainly the following variables:
-    * `USER` - run ludolph under this user
+4. **Optional:** Edit the init script `/etc/init.d/ludolph`, mainly the following variables:
+    * `USER` - run ludolph under this user. The user must be able to **read the configuration file** `/etc/ludolph.cfg`
     * `PIDDIR` and `PIDFILE` - path to pid file. Make sure that `USER` has proper write permissions
     * `DAEMON` - path to the ludolph executable script
 
 
 ### Configuration
 
-1. Download the configuration file
+1. **Download the configuration file**
     * RHEL/CentOS/Scientific/Fedora
 
         ```
@@ -54,7 +54,7 @@
         ```
         wget -O /etc/ludolph.cfg https://raw.github.com/erigones/Ludolph/master/ludolph/ludolph.cfg.example
         ```
-2. Edit the configuration file `/etc/ludolph.cfg`
+2. **Edit the configuration file `/etc/ludolph.cfg`**
 
     ```
     [global]
@@ -69,13 +69,13 @@
     ```
     * You probably want to fill in your jabber ID into the `users` and `admins` configuration variables so nobody (except you) will be able to talk to Ludolph
 
-3. Adjust the configuration file ownership and permissions. Nobody except the user under which Ludolph runs should be able to read it
+3. **Adjust the configuration file ownership and permissions.** Nobody except the user under which Ludolph runs should be able to read it
 
     ```
     chown USER /etc/ludolph.cfg
     chmod 0600 /etc/ludolph.cfg
     ```
-4. Start Ludolph
+4. **Start Ludolph**
 
     ```
     /etc/init.d/ludolph start
