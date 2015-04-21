@@ -12,16 +12,12 @@
         apt-get install python-pip
         ```
 2. **Install Ludolph**
-    * RHEL/CentOS/Scientific/Fedora
-
-        ```
-        python-pip install ludolph
-        ```
-    * Debian/Ubuntu
+    * RHEL/CentOS/Scientific/Fedora/Debian/Ubuntu
 
         ```
         pip install ludolph
         ```
+
 3. **Download the init script**
     * RHEL/CentOS/Scientific/Fedora
 
