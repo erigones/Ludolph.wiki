@@ -6,7 +6,7 @@ First, make sure you have got your [Ludolph bot installed and configured](How to
 
 [XMPP Extensions](https://xmpp.org/xmpp-protocols/xmpp-extensions/) can be built into Ludolph core.
 
-1. In the `ludolph/plugins` directory create new file with the name of your plugin, e.g. `sample.py`
+1. In the `ludolph/plugins` directory create a new file with the name of your plugin, e.g. `sample.py`
 2. Inside that directory create a class with the same name as your file; it has to be a child of the `LudolphPlugin` class
 
         from ludolph.plugins.plugin import LudolphPlugin
@@ -20,6 +20,6 @@ First, make sure you have got your [Ludolph bot installed and configured](How to
 
 ### Create 3rd party plugin
 
-Other extensions can be created as 3rd party plugin. Creating a 3rd party plugin is almost the same as creating a core plugin. One minor difference is that when registering with Ludolph configuration file use the whole python path for the section name (like a python import); e.g. `[thirdparty.plugin.sample]`
+Other extensions can be created as 3rd party plugins. Creating a 3rd party plugin is almost the same as creating a core plugin. One minor difference is that when registering with Ludolph configuration file use the whole python path for the section name (like a python import); e.g. `[thirdparty.plugin.sample]`
 
 We have prepared a [ludolph-skeleton](https://github.com/erigones/ludolph-skeleton) repository that contains the hello_world plugin. Skeleton has a structure of a pip installable application (for hello_world installation see the repository README file). It contains a plugin with three sample commands, each using a different decorators for sample usage.
