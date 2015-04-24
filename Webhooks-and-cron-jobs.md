@@ -2,6 +2,16 @@
 
 The internal web server can be enabled by configuring the `host` and `port` options in the `[webserver]` section in Ludolph's configuration file.
 
+#### Webhooks in base plugin
+
+URL        | Methods | Description
+---        | ---     | ---
+/          | GET     | Default web page - the _about_ message
+/ping      | GET     | pong
+/message   | POST    | Send private message to user
+/broadcast | POST    | Send private message to every user in Ludolph's roster
+/room      | POST    | Send message to MUC room
+
 #### @webhook
 
 The `@webhook` can be used on plugin methods which will turn them into web server views. The webhooks are using the [Bottle Web Framework](http://bottlepy.org).
