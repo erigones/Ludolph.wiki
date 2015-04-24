@@ -14,7 +14,7 @@ URL        | Methods | Description
 
 #### @webhook
 
-The `@webhook` can be used on plugin methods which will turn them into web server views. The webhooks are using the [Bottle Web Framework](http://bottlepy.org).
+The `@webhook` can be used on plugin methods which will turn them into web server views. The webhooks are using [Bottle Web Framework](http://bottlepy.org) - see the bottle documentation for more info.
 
 ```python
 from ludolph.web import webhook, request, abort
