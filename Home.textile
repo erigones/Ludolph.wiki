@@ -2,6 +2,8 @@
 * [[How to install and configure Ludolph]]
 * [[How to configure Zabbix to work with Ludolph]]
 * [[How to create a plugin]]
+* [[Commands]] (decorators)
+* [[Webhooks and cron jobs]] (decorators)
 * [[User subscription management]]
 
 !https://github.com/erigones/Ludolph/raw/master/ludolph/plugins/avatars/ludolph.png!
