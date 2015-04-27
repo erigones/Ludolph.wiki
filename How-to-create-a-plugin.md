@@ -23,3 +23,9 @@ First, make sure you have got your [Ludolph bot installed and configured](How to
 Other extensions can be created as 3rd party plugins. Creating a 3rd party plugin is almost the same as creating a core plugin. One minor difference is that when registering with Ludolph configuration file use the whole python path for the section name (like a python import); e.g. `[thirdparty.plugin.sample]`
 
 We have prepared a [ludolph-skeleton](https://github.com/erigones/ludolph-skeleton) repository that contains the hello_world plugin. Skeleton has a structure of a pip installable application (for hello_world installation see the repository README file). It contains a plugin with three sample commands, each using a different decorators for sample usage.
+
+### Plugin creation naming convention
+
+`Project name = ludolph_<project>`: where `ludolph-project` is github and pypi package name
+
+`Path to plugin = ludolph_<project>.<plugin>`: where `plugin` is created from plugin class name, lowercased and instead of spaces underscore used
