@@ -27,9 +27,9 @@ We have prepared a [ludolph-skeleton](https://github.com/erigones/ludolph-skelet
 
 ### Plugin naming convention
 
-`Project name = ludolph_<project>`: where `ludolph-<project>` is github and pypi package name
+`Project name = ludolph_<project>`: where `ludolph-<project>` is github and pypi package name.
 
-`Path to plugin = ludolph_<project>.<plugin>`: where `plugin` is created from plugin class name, lowercased and using underscores instead of spaces
+`Path to plugin = ludolph_<project>.<plugin>`: where `plugin` is created from plugin class name, lowercased and using underscores instead of spaces.
 
 ### Plugin versions
 
