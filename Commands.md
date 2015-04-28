@@ -32,7 +32,7 @@ By default the @command decorator checks if the user has a _user permission_, i.
 * room_admin_required
 
 ```python
-@command(admin_required=True)       # Check is user has admin permission
+@command(admin_required=True)       # Check if user has admin permission
 def my_admin_command(self, msg):
     pass
 ```
