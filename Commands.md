@@ -24,7 +24,7 @@ def my_command(self, msg):           # Every method receives the incoming messag
 ```
 **Note**: The command should not start with an underscore and underscores in method names are transformed to hyphens to generate the command name.
 
-By default the @command decorator checks if the user has a _user permission_, i.e. the callers JID is set in `users` configuration variable. To enable other permission checks you can use a combination of following @command parameters
+By default the @command decorator checks if the user has a _user permission_, i.e. the caller's JID is set in `users` configuration variable. To enable other permission checks you can use a combination of following @command parameters
 
 * user_required
 * admin_required
