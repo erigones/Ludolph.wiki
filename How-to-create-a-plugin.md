@@ -12,6 +12,7 @@ First, make sure you have got your [Ludolph bot installed and configured](How to
         from ludolph.plugins.plugin import LudolphPlugin
 
         class Sample(LudolphPlugin):
+            __version__ = __version__
             ...
 
 3. Each function with the `@command` decorator will be a Ludolph command
@@ -24,17 +25,18 @@ Other extensions can be created as 3rd party plugins. Creating a 3rd party plugi
 
 We have prepared a [ludolph-skeleton](https://github.com/erigones/ludolph-skeleton) repository that contains the hello_world plugin. Skeleton has a structure of a pip installable application (for hello_world installation see the repository README file). It contains a plugin with three sample commands, each using a different decorators for sample usage.
 
-### Plugin creation naming convention
+### Plugin naming convention
 
-`Project name = ludolph_<project>`: where `ludolph-project` is github and pypi package name
+`Project name = ludolph_<project>`: where `ludolph-<project>` is github and pypi package name
 
-`Path to plugin = ludolph_<project>.<plugin>`: where `plugin` is created from plugin class name, lowercased and instead of spaces underscore used
+`Path to plugin = ludolph_<project>.<plugin>`: where `plugin` is created from plugin class name, lowercased and using underscores instead of spaces
 
 ### Plugin versions
 
-Ludolph has version command in its base set of commands, you can add support for your plugin to be able to use this feature just add ```__version__``` variable into your instance of ```LudolphPlugin``` object:
+Ludolph has a version command in its base sets of commands. You can add version support to your plugin, by adding ```__version__``` attribute into your instance of ```LudolphPlugin``` object.
 
 ```python
+from ludolph.plugins.plugin import LudolphPlugin
 from sample_plugin import __version__
 
 class SamplePlugin(LudolphPlugin):
