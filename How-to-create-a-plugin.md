@@ -45,3 +45,21 @@ class SamplePlugin(LudolphPlugin):
     """
     __version__ = __version__
 ```
+
+### Persistent plugin data
+
+Since Ludolph version 0.6.0 it is possible to enable a persistent DB file by setting the `dbfile` option in Ludolph's configuration file. Data are saved into the DB during the shutdown process and loaded when Ludolph starts. This offers the possibility not to loose data between restarts. Plugins can use this feature by setting the plugin instance attribute `persistent_attrs` to a collection of strings representing instance attribute names, that should be synced with the persistent DB. The values must be serializable by the pickle module.
+
+```python
+from ludolph.command import command
+from ludolph.plugins.plugin import LudolphPlugin
+
+class SamplePlugin(LudolphPlugin):
+    persistent_attrs = ('data',)
+    data = None
+
+    @command
+    def some_command(self, msg):
+        self.data = {'my': 'persistent data'}
+        ...
+```
