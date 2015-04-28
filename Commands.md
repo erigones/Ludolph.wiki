@@ -63,7 +63,8 @@ def my_command(self, msg, *args):
 #### @admin_required [DEPRECATED]
 
 The command will be accessible only by admin users.
-**Note**: This decorator is deprecated. Use the admin_required parameter in the [@command](#@command) decorator instead.
+
+**Note**: This decorator is deprecated. Use the admin_required parameter in the [@command](#command) decorator instead.
 
 ```python
 @command
@@ -77,7 +78,7 @@ def my_command(self, msg):
 
 #### CommandError
 
-You can raise the CommandError exception to send a standard error message to the user.
+You can raise the `CommandError` exception to send a standard error message to the user.
 
 ```python
 @command
