@@ -42,14 +42,14 @@ def my_admin_command(self, msg):
 
 Ensure that the command receives `n` positional arguments. When using `@parameter_required(0)` your command will receive unlimited number of positional arguments - it is always used with `*args` and useful for situations when you want to check the parameters inside the command itself.
 
-**Note**: To use optional keyword parameters you don't have to use the `@parameter_required()` decorator.
-
 ```python
 @command
 @parameter_required(2)                  # The command must be run with 2 parameters, otherwise an error message is sent to the user
 def my_command(self, msg, arg1, arg2):
     ...
 ```
+
+**Note**: To use optional keyword parameters you don't have to use the `@parameter_required()` decorator.
 
 ```python
 @command
