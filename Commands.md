@@ -3,10 +3,10 @@
 Ludolph commands are just plugin methods decorated with the `@command` decorator. There are also other decorators useful for quickly creating new commands.
 
 ```python
-from ludolph.command import CommandError, command, parameter_required, admin_required
+from ludolph.command import CommandError, command, parameter_required
 ```
 
-#### @command
+#### @command(stream_output=False, reply_output=True, user_required=True, admin_required=False, room_user_required=False, room_admin_required=False)
 
 ```python
 @command                             # The decorator (required)
@@ -16,17 +16,18 @@ def my_command(self, msg):           # Every method receives the incoming messag
 ```
 **Note**: The command should not start with an underscore and underscores in method names are transformed to hyphens to generate the command name.
 
-
-#### @admin_required
-
-The command will be accessible only by admin users.
+By default the @command decorator checks if the user has a _user permission_, i.e. the callers JID is set in `users` configuration variable. To enable other permission checks you can use a combination of following @command parameters
+* user_required
+* admin_required
+* room_user_required
+* room_admin_required
 
 ```python
-@command
-@admin_required                  # Non-admin users will receive an error message
-def my_command(self, msg):
-    ...
+@command(admin_required=True)       # Check is user has admin permission
+def my_admin_command(self, msg):
+    pass
 ```
+
 
 #### @parameter_required(n)
 
@@ -48,6 +49,20 @@ def my_command(self, msg, *args):
     if len(args) > 1:
         ...
 ```
+
+
+#### @admin_required [DEPRECATED]
+
+The command will be accessible only by admin users.
+**Note**: This decorator is deprecated. Use the admin_required parameter in the [@command](#@command) decorator instead.
+
+```python
+@command
+@admin_required                  # Non-admin users will receive an error message
+def my_command(self, msg):
+    ...
+```
+
 
 ### Exceptions
 
