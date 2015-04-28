@@ -29,3 +29,17 @@ We have prepared a [ludolph-skeleton](https://github.com/erigones/ludolph-skelet
 `Project name = ludolph_<project>`: where `ludolph-project` is github and pypi package name
 
 `Path to plugin = ludolph_<project>.<plugin>`: where `plugin` is created from plugin class name, lowercased and instead of spaces underscore used
+
+### Plugin versions
+
+Ludolph has version command in its base set of commands, you can add support for your plugin to be able to use this feature just add ```__version__``` variable into your instance of ```LudolphPlugin``` object:
+
+```python
+from sample_plugin import __version__
+
+class SamplePlugin(LudolphPlugin):
+    """
+    Ludolph jabber bot sample plugin.
+    """
+    __version__ = __version__
+```
