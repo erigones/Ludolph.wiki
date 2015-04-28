@@ -33,7 +33,7 @@ We have prepared a [ludolph-skeleton](https://github.com/erigones/ludolph-skelet
 
 ### Plugin versions
 
-Ludolph has a version command in its base sets of commands. You can add version support to your plugin, by adding ```__version__``` attribute into your instance of ```LudolphPlugin``` object.
+Ludolph has a version command in its base set of commands. You can add version support to your plugin, by adding ```__version__``` attribute into your instance of ```LudolphPlugin``` object.
 
 ```python
 from ludolph.plugins.plugin import LudolphPlugin
