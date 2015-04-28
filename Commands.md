@@ -6,7 +6,12 @@ Ludolph commands are just plugin methods decorated with the `@command` decorator
 from ludolph.command import CommandError, command, parameter_required
 ```
 
-#### @command(stream_output=False, reply_output=True, user_required=True, admin_required=False, room_user_required=False, room_admin_required=False)
+#### @command
+
+**Syntax**:
+```
+@command(stream_output=False, reply_output=True, user_required=True, admin_required=False, room_user_required=False, room_admin_required=False)
+```
 
 ```python
 @command                             # The decorator (required)
@@ -17,6 +22,7 @@ def my_command(self, msg):           # Every method receives the incoming messag
 **Note**: The command should not start with an underscore and underscores in method names are transformed to hyphens to generate the command name.
 
 By default the @command decorator checks if the user has a _user permission_, i.e. the callers JID is set in `users` configuration variable. To enable other permission checks you can use a combination of following @command parameters
+
 * user_required
 * admin_required
 * room_user_required
