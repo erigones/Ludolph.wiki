@@ -8,6 +8,8 @@ from ludolph.command import CommandError, command, parameter_required
 
 #### @command
 
+Use to register a Ludolph command.
+
 **Syntax**:
 ```
 @command(stream_output=False, reply_output=True, user_required=True, admin_required=False, room_user_required=False, room_admin_required=False)
