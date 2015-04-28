@@ -29,11 +29,11 @@ We have prepared a [ludolph-skeleton](https://github.com/erigones/ludolph-skelet
 
 `Project name = ludolph_<project>`: where `ludolph-<project>` is a github and pypi package name.
 
-`Path to plugin = ludolph_<project>.<plugin>`: where `plugin` is created from plugin class name, lowercased and using underscores instead of spaces.
+`Path to plugin = ludolph_<project>.<plugin>`: where `plugin` is created from plugin class name, lower-cased and using underscores instead of spaces.
 
 ### Plugin versions
 
-Ludolph has a version command in its base set of commands. You can add version support to your plugin, by adding ```__version__``` attribute into your instance of ```LudolphPlugin``` object.
+Ludolph has a version command in its base set of commands. You can add version support to your plugin, by adding ```__version__``` attribute into your plugin class.
 
 ```python
 from ludolph.plugins.plugin import LudolphPlugin
