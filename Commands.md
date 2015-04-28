@@ -13,6 +13,7 @@ from ludolph.command import CommandError, command, parameter_required
 @command(stream_output=False, reply_output=True, user_required=True, admin_required=False, room_user_required=False, room_admin_required=False)
 ```
 
+**Example**:
 ```python
 @command                             # The decorator (required)
 def my_command(self, msg):           # Every method receives the incoming message object as the first positional argument
