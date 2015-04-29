@@ -1,6 +1,6 @@
 ### Webhooks
 
-The internal web server can be enabled by configuring the `host` and `port` options in the `[webserver]` section in Ludolph's configuration file.
+The internal web server can be enabled by configuring the `host` and `port` options in the `[webserver]` section of Ludolph's configuration file.
 
 #### Webhooks in base plugin
 
