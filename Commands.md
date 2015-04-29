@@ -3,7 +3,7 @@
 Ludolph commands are just plugin methods decorated with the `@command` decorator.
 
 ```python
-from ludolph.command import CommandError, command
+from ludolph.command import command
 ```
 
 #### @command
@@ -59,6 +59,10 @@ The decorated command will be accessible only by admin users.
 
 
 ### Exceptions
+
+```python
+from ludolph.command import CommandError, PermissionDenied, MissingParameter, command
+```
 
 #### CommandError
 
