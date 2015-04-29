@@ -47,15 +47,11 @@ def my_command(self, msg, arg1, arg2, kwarg1=None):   # The command must be run 
 
 #### @parameter_required(n) [DEPRECATED]
 
-Ensure that the command receives `n` positional arguments.
-
-**Note**: This decorator is *deprecated*. The required parameters are now determined by the command function signature and checked automatically.
+**Warning**: This decorator is *deprecated*. The required parameters are now determined by the command function signature and checked automatically.
 
 #### @admin_required [DEPRECATED]
 
-The decorated command will be accessible only by admin users.
-
-**Note**: This decorator is *deprecated*. Use the admin_required parameter in the [@command](#command) decorator instead.
+**Warning**: This decorator is *deprecated*. Use the admin_required parameter in the [@command](#command) decorator instead.
 
 
 ### Exceptions
