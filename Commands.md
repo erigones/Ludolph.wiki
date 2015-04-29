@@ -78,7 +78,7 @@ def echo(self, msg, *args):
 
 #### PermissionDenied
 
-[CommandError](#CommandError) exception with predefined error message: _Permission denied_.
+[CommandError](#commanderror) exception with predefined error message: _Permission denied_.
 
 ```python
 @command
@@ -92,4 +92,4 @@ def my_command(self, msg):
 
 #### MissingParameter
 
-[CommandError](#CommandError) exception with predefined error message: _Missing parameter_.
+[CommandError](#commanderror) exception with predefined error message: _Missing parameter_.
