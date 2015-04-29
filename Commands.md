@@ -1,18 +1,20 @@
 ### Commands
 
-Ludolph commands are just plugin methods decorated with the `@command` decorator. There are also other decorators useful for quickly creating new commands.
+Ludolph commands are just plugin methods decorated with the `@command` decorator.
 
 ```python
-from ludolph.command import CommandError, command, parameter_required
+from ludolph.command import CommandError, command
 ```
 
 #### @command
 
 Use to register a Ludolph command.
 
-**Syntax**:
+**Usage**:
 ```
-@command(stream_output=False, reply_output=True, user_required=True, admin_required=False, room_user_required=False, room_admin_required=False)
+@command(stream_output=False, reply_output=True,
+         user_required=True, admin_required=False,
+         room_user_required=False, room_admin_required=False)
 ```
 
 **Example**:
@@ -37,43 +39,23 @@ def my_admin_command(self, msg):
     pass
 ```
 
+```python
+@command               
+def my_command(self, msg, arg1, arg2, kwarg1=None):   # The command must be run with positional 2 parameters,
+    ...                                               # otherwise an error message is sent to the user
+```
 
-#### @parameter_required(n)
+#### @parameter_required(n) [DEPRECATED]
 
 Ensure that the command receives `n` positional arguments.
 
-**Note**: To use optional keyword parameters you don't have to use the `@parameter_required()` decorator.
-
-```python
-@command
-@parameter_required(2)                  # The command must be run with 2 parameters, otherwise an error message is sent to the user
-def my_command(self, msg, arg1, arg2):
-    ...
-```
-
-When using `@parameter_required(0)` your command will receive unlimited number of positional arguments - it is always used with `*args` and useful for situations when you want to check the parameters inside the command itself.
-
-```python
-@command
-@parameter_required(0)                  # The command accepts any number of arguments
-def my_command(self, msg, *args):
-    if len(args) > 1:
-        ...
-```
-
+**Note**: This decorator is *deprecated*. The required parameters are now determined by the command function signature and checked automatically.
 
 #### @admin_required [DEPRECATED]
 
-The command will be accessible only by admin users.
+The decorated command will be accessible only by admin users.
 
-**Note**: This decorator is deprecated. Use the admin_required parameter in the [@command](#command) decorator instead.
-
-```python
-@command
-@admin_required                  # Non-admin users will receive an error message
-def my_command(self, msg):
-    ...
-```
+**Note**: This decorator is *deprecated*. Use the admin_required parameter in the [@command](#command) decorator instead.
 
 
 ### Exceptions
@@ -84,11 +66,30 @@ You can raise the `CommandError` exception to send a standard error message to t
 In fact, this is the preferred way to inform a user about an error.
 
 ```python
+@command(stream_output=True)
+def echo(self, msg, *args):
+    if not args:
+        raise CommandError('You gave me nothing to echo :(')
+
+    for arg in args:
+        yield 'I have received parameter: "%s"' % arg
+        time.sleep(0.3)
+```
+
+#### PermissionDenied
+
+[CommandError](#CommandError) exception with predefined error message: _Permission denied_.
+
+```python
 @command
 def my_command(self, msg):
     user = self.xmpp.get_jid(msg)   # Get the request user
 
     if user != 'user@example.com':
-        raise CommandError('Permission denied')
+        raise PermissionDenied
     ...
 ```
+
+#### MissingParameter
+
+[CommandError](#CommandError) exception with predefined error message: _Missing parameter_.
