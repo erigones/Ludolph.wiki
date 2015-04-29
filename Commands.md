@@ -67,7 +67,7 @@ from ludolph.command import CommandError, PermissionDenied, MissingParameter, co
 #### CommandError
 
 You can raise the `CommandError` exception to send a standard error message to the user.
-In fact, this is the preferred way to inform a user about an error.
+In fact, this is the preferred way to inform the user about an error.
 
 ```python
 @command(stream_output=True)
