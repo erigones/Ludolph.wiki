@@ -31,6 +31,19 @@ We have prepared a [ludolph-skeleton](https://github.com/erigones/ludolph-skelet
 
 `Path to plugin = ludolph_<project>.<plugin>`: where `plugin` is created from plugin class name, lower-cased and using underscores instead of spaces.
 
+### Plugin file structure convention
+
+```bash
+ludolph-skeleton           # Project name
+├── LICENSE
+├── MANIFEST.in
+├── README.rst
+├── ludolph_skeleton       # Python package
+│   ├── __init__.py
+│   └── hello_world.py     # Plugin name; the LudolphPlugin class must be called HelloWorld
+└── setup.py
+```
+
 ### Plugin versions
 
 Ludolph has a version command in its base set of commands. You can add version support to your plugin, by adding ```__version__``` attribute into your plugin class.
