@@ -1,7 +1,7 @@
 ## Internal Plugins
 
 * [base](../blob/master/ludolph/plugins/base.py) - Basic Ludolph commands
-* [commands](../blob/master/ludolph/plugins/commands.py) - Dynamic Ludolph commands associated with real OS commands and scripts, just by editing the config file
+* [commands](../blob/master/ludolph/plugins/commands.py) - Dynamic Ludolph commands associated with real OS commands and scripts; created just by editing the config file
 * [muc](../blob/master/ludolph/plugins/muc.py) - Multi-User chat room commands 
 
 ## External Plugins
