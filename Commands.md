@@ -11,7 +11,7 @@ from ludolph.command import command
 Use to register a Ludolph command.
 
 **Usage**:
-```
+```python
 @command(stream_output=False, reply_output=True,
          user_required=True, admin_required=False,
          room_user_required=False, room_admin_required=False)
