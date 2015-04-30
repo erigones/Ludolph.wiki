@@ -20,9 +20,9 @@ Use to register a Ludolph command.
 **Example**:
 ```python
 @command                             # The decorator (required)
-def my_command(self, msg):           # Every method receives the incoming message object as the first positional argument
+def my_command(self, msg):           # Every method receives the incoming message object as the 2nd positional argument
     """My command documentation."""  # The docstring is used as command documentation
-    return 'This is my command'      # The command should return a string which will be send as a reply to the original message
+    return 'This is my command'      # The command should return a string which will be send as a reply to the original message sender
 ```
 **Note**: The command should not start with an underscore and underscores in method names are transformed to hyphens to generate the command name.
 
@@ -38,6 +38,8 @@ By default the `@command` decorator checks if the user has a _user permission_, 
 def my_admin_command(self, msg):
     pass
 ```
+
+Each command method must be a bound method, hence the first parameter is the plugin instance. The second parameter is always a message object. Additional positional, keyword, or "star" (`*`) arguments may be specified. 
 
 ```python
 @command               
