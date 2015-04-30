@@ -59,6 +59,28 @@ class SamplePlugin(LudolphPlugin):
     __version__ = __version__
 ```
 
+### Plugin initialization and cleanup
+
+The preferred way to run some code during plugin initialization is to override the `__post_init__()` method. 
+
+```python
+from ludolph.plugins.plugin import LudolphPlugin
+
+class SamplePlugin(LudolphPlugin):
+    __version__ = '1.0'
+    foo = None
+
+    def __post_init__(self):
+        # You can read your plugin configuration here
+        self.foo = self.config.get('foo, None)
+
+    def __destroy__(self):
+       # Do some cleanup here
+       pass
+```
+
+In addition, you may also use the ```__init__(self, xmpp, config, reinit=False, **kwargs)`` method to do some early initialization stuff, e.g. check plugin dependencies. Just *don't forget to call the parent `__init__` method*.
+
 ### Persistent plugin data
 
 Since Ludolph version 0.6.0 it is possible to enable a persistent DB file by setting the `dbfile` option in Ludolph's configuration file. Data are saved into the DB during the shutdown process and loaded when Ludolph starts. This offers the possibility not to loose data between restarts. Plugins can use this feature by setting the plugin instance attribute `persistent_attrs` to a collection of strings representing instance attribute names, that should be synced with the persistent DB. The values must be serializable by the pickle module.
