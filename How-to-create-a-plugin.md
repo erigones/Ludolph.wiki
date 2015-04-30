@@ -1,7 +1,3 @@
-First, make sure you have got your [Ludolph bot installed and configured](How to install and configure Ludolph)
-
-***
-
 ### Create core plugin
 
 [XMPP Extensions](https://xmpp.org/xmpp-protocols/xmpp-extensions/) can be built into Ludolph core.
