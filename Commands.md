@@ -10,14 +10,14 @@ from ludolph.command import command
 
 Use to register a Ludolph command.
 
-**Usage**:
+###### Usage
 ```python
 @command(stream_output=False, reply_output=True,
          user_required=True, admin_required=False,
          room_user_required=False, room_admin_required=False)
 ```
 
-**Example**:
+###### Example
 ```python
 @command                             # The decorator (required)
 def my_command(self, msg):           # Every method receives the incoming message object as the 2nd positional argument
@@ -26,6 +26,16 @@ def my_command(self, msg):           # Every method receives the incoming messag
 ```
 **Note**: The command should not start with an underscore and underscores in method names are transformed to hyphens to generate the command name.
 
+###### Parameters
+Each command method must be a bound method, hence the first parameter is the plugin instance. The second parameter is always a message object. Additional positional, keyword, or "star" (`*`) arguments may be specified. 
+
+```python
+@command               
+def my_command(self, msg, arg1, arg2, kwarg1=None):   # The command must be run with positional 2 parameters,
+    ...                                               # otherwise an error message is sent to the user
+```
+
+###### Permissions
 By default the `@command` decorator checks if the user has a _user permission_, i.e. the caller's JID is set in `users` configuration variable. To enable other permission checks use a combination of following `@command` parameters:
 
 * user_required
@@ -39,21 +49,13 @@ def my_admin_command(self, msg):
     pass
 ```
 
-Each command method must be a bound method, hence the first parameter is the plugin instance. The second parameter is always a message object. Additional positional, keyword, or "star" (`*`) arguments may be specified. 
-
-```python
-@command               
-def my_command(self, msg, arg1, arg2, kwarg1=None):   # The command must be run with positional 2 parameters,
-    ...                                               # otherwise an error message is sent to the user
-```
-
 #### @parameter_required(n) [DEPRECATED]
 
-**Warning**: This decorator is *deprecated*. The required parameters are now determined by the command function signature and checked automatically.
+**Warning**: This decorator is **deprecated**. The required parameters are now determined by the command function signature and checked automatically.
 
 #### @admin_required [DEPRECATED]
 
-**Warning**: This decorator is *deprecated*. Use the admin_required parameter in the [@command](#command) decorator instead.
+**Warning**: This decorator is **deprecated**. Use the admin_required parameter in the [@command](#command) decorator instead.
 
 
 ### Exceptions
