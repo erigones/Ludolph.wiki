@@ -61,7 +61,7 @@ class SamplePlugin(LudolphPlugin):
 
 ### Plugin initialization and cleanup
 
-The preferred way to run some code during plugin initialization is to override the `__post_init__()` method. 
+The preferred way to run some code during plugin initialization is to implement the `__post_init__()` method. 
 
 ```python
 from ludolph.plugins.plugin import LudolphPlugin
@@ -79,7 +79,7 @@ class SamplePlugin(LudolphPlugin):
        pass
 ```
 
-In addition, you may also use the `__init__(self, xmpp, config, reinit=False, **kwargs)` method to do some early initialization stuff, e.g. check plugin dependencies. Just *don't forget to call the parent `__init__` method*.
+In addition, you may also override the `__init__(self, xmpp, config, reinit=False, **kwargs)` method to do some early initialization stuff, e.g. check plugin dependencies. Just *don't forget to call the parent `__init__` method*.
 
 ### Persistent plugin data
 
