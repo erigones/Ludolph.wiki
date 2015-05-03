@@ -2,6 +2,8 @@
 
 The internal web server can be enabled by configuring the `host` and `port` options in the `[webserver]` section of Ludolph's configuration file.
 
+**Warning:** Web hooks in default plugins **do not** care about authentication or any credentials verification.
+
 #### Webhooks in base plugin
 
 URL        | Methods | Description
