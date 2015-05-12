@@ -31,6 +31,15 @@
         wget -O /etc/init.d/ludolph https://raw.github.com/erigones/Ludolph/master/init.d/ludolph.debian
         chmod +x /etc/init.d/ludolph
         ```
+
+    * Systemd
+
+        ```
+        wget -O /usr/lib/tmpfiles.d https://raw.github.com/erigones/Ludolph/master/init.d/ludolph.conf
+        mkdir /usr/lib/systemd/system
+        wget -O /usr/lib/systemd/system https://raw.github.com/erigones/Ludolph/master/init.d/ludolph.service
+        systemd-tmpfiles --create /usr/lib/tmpfiles.d/ludolph.conf
+        ```
 4. **Optional:** Edit the init script `/etc/init.d/ludolph`, mainly the following variables:
     * `USER` - run ludolph under this user. The user must be able to **read the configuration file** `/etc/ludolph.cfg`
     * `PIDDIR` and `PIDFILE` - path to pid file. Make sure that `USER` has proper write permissions
@@ -50,6 +59,7 @@
         ```
         wget -O /etc/ludolph.cfg https://raw.github.com/erigones/Ludolph/master/ludolph/ludolph.cfg.example
         ```
+   
 2. **Edit the configuration file `/etc/ludolph.cfg`**
 
     ```
@@ -76,6 +86,13 @@
     ```
     /etc/init.d/ludolph start
     ```
+
+for OS using Systemd:
+
+    ```
+    systemctl enable ludolph.service && systemctl start ludolph.service
+    ```
+ 
     * In case of problems, check the `logfile`
 
 
