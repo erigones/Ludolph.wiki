@@ -87,10 +87,10 @@
     /etc/init.d/ludolph start
     ```
 
-for OS using Systemd:
+    for OS using Systemd:
 
     ```
-    systemctl enable ludolph.service && systemctl start ludolph.service
+    systemctl start ludolph.service
     ```
  
     * In case of problems, check the `logfile`
