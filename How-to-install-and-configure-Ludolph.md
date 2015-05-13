@@ -35,10 +35,9 @@
     * Systemd
 
         ```
-        wget -O /usr/lib/tmpfiles.d https://raw.github.com/erigones/Ludolph/master/init.d/ludolph.conf
-        mkdir /usr/lib/systemd/system
-        wget -O /usr/lib/systemd/system https://raw.github.com/erigones/Ludolph/master/init.d/ludolph.service
-        systemd-tmpfiles --create /usr/lib/tmpfiles.d/ludolph.conf
+        wget -O /etc/tmpfiles.d https://raw.github.com/erigones/Ludolph/master/init.d/ludolph.conf
+        wget -O /etc/systemd https://raw.github.com/erigones/Ludolph/master/init.d/ludolph.service
+        systemd-tmpfiles --create /etc/tmpfiles.d/ludolph.conf
         ```
 4. **Optional:** Edit the init script `/etc/init.d/ludolph`, mainly the following variables:
     * `USER` - run ludolph under this user. The user must be able to **read the configuration file** `/etc/ludolph.cfg`
@@ -84,13 +83,7 @@
 4. **Start Ludolph**
 
     ```
-    /etc/init.d/ludolph start
-    ```
-
-    for OS using Systemd:
-
-    ```
-    systemctl start ludolph.service
+    service ludolph start
     ```
  
     * In case of problems, check the `logfile`
