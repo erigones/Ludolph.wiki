@@ -54,6 +54,6 @@ First, make sure you have got your [Ludolph bot up and running](How to install a
 3. **Restart Ludolph**
 
 	```bash
-	/etc/init.d/ludolph restart
+	service ludolph restart
 	```
 	* In case of problems, check the `logfile`
