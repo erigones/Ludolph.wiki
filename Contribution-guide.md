@@ -20,6 +20,14 @@ All issues are handled by [Github issue tracker](https://github.com/erigones/Lud
 
 If there is something you are missing, and wish to be implemented in Ludolph, feel free to create an issue and mark it as enhancement.
 
+### Update Ludolph core
+
+All development is done on [Github](https://github.com/erigones/Ludolph), create your [fork](https://github.com/erigones/Ludolph/fork) and update Ludolph. Once you are happy with your changes create [pull request](https://help.github.com/articles/using-pull-requests) and we will review and merge as soon as we can. To make our review easier please do all your work in separate [branch](https://git-scm.com/book/en/v1/Git-Branching), if there is a bug for your change ideally include the bug number in the branch name. We encourage you to write tests for your code (how ever it is not required).
+
+### Write a test
+
+We realize that Ludolph lacks tests, so you can help us by creating any form of automated testing.
+
 ### Getting help
 
 If you look for help give us a should at [Google+ community](https://plus.google.com/u/0/communities/112192048027134229675).
