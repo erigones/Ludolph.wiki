@@ -49,15 +49,6 @@ def my_admin_command(self, msg):
     pass
 ```
 
-#### @parameter_required(n) [DEPRECATED]
-
-**Warning**: This decorator is **deprecated**. The required parameters are now determined by the command function signature and checked automatically.
-
-#### @admin_required [DEPRECATED]
-
-**Warning**: This decorator is **deprecated**. Use the admin_required parameter in the [@command](#command) decorator instead.
-
-
 ### Exceptions
 
 ```python
