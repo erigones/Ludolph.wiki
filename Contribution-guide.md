@@ -12,7 +12,7 @@ If you feel that our documentation needs an upgrade or we miss something to docu
 
 ### Create plugin
 
-Ludolph has built-in support for plugins. If you want to hook your app, so you can interact with it via jabber, create a plugin a don't forget to let us know. We have prepared a [ludolph-skeleton](https://github.com/erigones/ludolph-skeleton) repository that contains a hello_world plugin. You can read the whole article with [guidance for plugin creation](How to create a plugin)
+Ludolph has built-in support for plugins. If you want to hook your app, so you can interact with it via jabber, create a plugin a don't forget to let us know. We have prepared a [ludolph-skeleton](https://github.com/erigones/ludolph-skeleton) repository that contains a hello_world plugin. You can read the whole article with [guidance for plugin creation](How to create a plugin).
 
 ### Suggest an improvement, or report bug
 
