@@ -18,8 +18,8 @@ You can define a specific directory where you have stored your own avatar files.
 
 #### Is there a way how can I help?
 
-Sure, there are multiple ways how to help, depends on your skill there are plenty of ways how to get involved. Best way is to start by reading [[Contribution guide]]
+Sure, there are multiple ways how to help, depends on your skill there are plenty of ways how to get involved. Best way is to start by reading [[Contribution guide]].
 
 #### Can I create a plugin for Ludolph?
 
-Yes, absolutely. Ludolph supports 3rd party plugins, you can read more about it in the article [[How to create a plugin]]
+Yes, absolutely. Ludolph supports 3rd party plugins, you can read more about it in the article [[How to create a plugin]].
