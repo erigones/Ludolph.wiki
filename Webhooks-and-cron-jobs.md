@@ -10,14 +10,14 @@ URL        | Methods | Description
 ---        | ---     | ---
 /          | GET     | Default web page - the _about_ message
 /ping      | GET     | pong
-/message   | POST    | Send private message to user
-/broadcast | POST    | Send private message to every user in Ludolph's roster
+/message   | POST    | Send private message (`msg` parameter) to user (`jid` parameter)
+/broadcast | POST    | Send private message (`msg` parameter) to every user in Ludolph's roster
 
 #### Webhooks in muc plugin
 
 URL        | Methods | Description
 ---        | ---     | ---
-/room      | POST    | Send message to MUC room
+/room      | POST    | Send message (`msg` parameter) to MUC room
 
 #### @webhook
 
