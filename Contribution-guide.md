@@ -8,7 +8,7 @@ You can help out by spreading the word about Ludolph, or join our [community on 
 
 [Github wiki](https://github.com/erigones/Ludolph/wiki) is used to guide users and developers the right way. If you don't know how to do something, we probably missed it in our wiki. Documentation is a never ending process so we welcome any improvement suggestions, feel free to create issues in our bug tracker.
 
-If you feel that our documentation needs an upgrade or we miss something to document properly, feel free to update it, or just give us a shout at our [Google+ community](https://plus.google.com/u/0/communities/112192048027134229675)
+If you feel that our documentation needs an upgrade or we miss something to document properly, feel free to update it, or just give us a shout at our [Google+ community](https://plus.google.com/u/0/communities/112192048027134229675).
 
 ### Create plugin
 
