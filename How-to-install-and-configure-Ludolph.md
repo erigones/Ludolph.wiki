@@ -17,6 +17,11 @@
         ```
         pip install ludolph
         ```
+        * Or install the latest development version
+
+               ```
+               pip install https://github.com/erigones/ludolph/zipball/master
+               ```
 
 3. **Download the init script**
     * RHEL/CentOS/Scientific/Fedora
