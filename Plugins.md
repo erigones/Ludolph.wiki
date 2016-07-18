@@ -11,3 +11,4 @@
 * [ludolph-erigones](https://github.com/erigones/ludolph-erigones) - Erigones API plugin
 * [ludolph-weather](https://github.com/erigones/ludolph-weather) - Weather forecast plugin
 * [ludolph-ansible](https://github.com/erigones/ludolph-ansible) - Ludolph integration with Ansible
+* [ludolph-vcs](https://github.com/erigones/ludolph-vcs) - Ludolph integration with version control systems (GitLab, GitHub, etc.)
