@@ -8,4 +8,4 @@
 * [[User subscription management]]
 * [[Plugins]]
 
-!https://github.com/erigones/Ludolph/raw/master/ludolph/plugins/avatars/ludolph.png!
+![Ludolph](https://github.com/erigones/Ludolph/raw/master/ludolph/plugins/avatars/ludolph.png)
