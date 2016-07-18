@@ -30,4 +30,4 @@ We realize that Ludolph lacks tests, so you can help us by creating any form of 
 
 ### Getting help
 
-If you look for help give us a should at [Google+ community](https://plus.google.com/u/0/communities/112192048027134229675).
+If you look for help give us a shout at [Google+ community](https://plus.google.com/u/0/communities/112192048027134229675).
