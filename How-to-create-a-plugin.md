@@ -94,3 +94,11 @@ class SamplePlugin(LudolphPlugin):
         self.data = {'my': 'persistent data'}
         ...
 ```
+
+### Plugin commands
+
+Please see the [[Commands]] wiki page.
+
+### Plugin webhooks and cronjobs
+
+Please see the [[Webhooks and cron jobs]] wiki page.
