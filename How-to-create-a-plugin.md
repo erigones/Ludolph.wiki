@@ -1,4 +1,4 @@
-### Create core plugin
+### Creating a core plugin
 
 [XMPP Extensions](https://xmpp.org/xmpp-protocols/xmpp-extensions/) can be built into Ludolph core.
 
@@ -15,7 +15,7 @@
 4. Add a new section (it can be empty) named after your plugin file into the Ludolph configuration file; e.g. `[sample]`
 5. After reloading Ludolph you can use your plugin (check the log file in case of problems)
 
-### Create 3rd party plugin
+### Creating a 3rd party plugin
 
 Other extensions can be created as 3rd party plugins. Creating a 3rd party plugin is almost the same as creating a core plugin. One minor difference is that when registering with Ludolph configuration file use the whole python path for the section name (like a python import); e.g. `[thirdparty.plugin.sample]`
 
