@@ -10,6 +10,6 @@
 * [ludolph-zabbix](https://github.com/erigones/ludolph-zabbix) - Always installed with Ludolph. See [How to configure Zabbix to work with Ludolph](How to configure Zabbix to work with Ludolph)
 * [ludolph-erigones](https://github.com/erigones/ludolph-erigones) - Erigones API plugin
 * [ludolph-weather](https://github.com/erigones/ludolph-weather) - Weather forecast plugin
-* [ludolph-ansible](https://github.com/erigones/ludolph-ansible) - Ludolph integration with Ansible
+* [ludolph-ansible](https://github.com/erigones/ludolph-ansible) - Ludolph integration with Ansible (DEAD)
 * [ludolph-vcs](https://github.com/erigones/ludolph-vcs) - Ludolph integration with version control systems (GitLab, GitHub, etc.)
 * [ludolph-chatbot](https://github.com/erigones/ludolph-chatbot) - Ludolph conversation plugin
