@@ -96,4 +96,4 @@
 
 ***
 
-Check out the [Zabbix integration howto](How to configure Zabbix to work with Ludolph) if you wish to setup zabbix alerting and control zabbix via Ludolph
+Check out the [Zabbix integration howto](How-to-configure-Zabbix-to-work-with-Ludolph) if you wish to setup zabbix alerting and control zabbix via Ludolph
